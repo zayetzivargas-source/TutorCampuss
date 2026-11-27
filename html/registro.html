@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TutorCampus - Crear Cuenta</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="icon" type="image/x-icon" href="../favicon/favicon.ico">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <main class="login-card">
+      <nav class="top-nav">
+        <a href="../index.html" class="nav-btn">← Iniciar sesión</a>
+      </nav>
+
+      <header class="card-header">
+        <h1 class="app-title">TutorCampus</h1>
+        <h2 class="subtitle">CREAR CUENTA</h2>
+      </header>
+
+      <form class="login-form" id="registroForm" action="#" method="POST">
+
+        <div class="input-group">
+          <input type="text" id="fullname" placeholder="Nombre completo" required autocomplete="name">
+        </div>
+
+        <div class="input-group">
+          <input type="email" id="email" placeholder="Correo Institucional" required autocomplete="email">
+        </div>
+
+        <div class="input-group">
+          <div class="input-wrapper">
+            <input type="password" id="password" placeholder="Contraseña (mínimo 8 caracteres)" required minlength="8" autocomplete="new-password">
+          </div>
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="confirm-password" placeholder="Confirmar contraseña" required autocomplete="new-password">
+        </div>
+
+        <div class="role-selection">
+          <p class="role-label">Regístrate como:</p>
+          <div class="role-buttons">
+            <button type="button" class="btn btn-role is-selected" id="btnEstudiante" aria-pressed="true">Estudiante</button>
+            <button type="button" class="btn btn-role" id="btnTutor" aria-pressed="false">Tutor</button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Registrarme</button>
+
+        <p id="regMsg" class="form-msg" role="alert"></p>
+
+        <div class="divider-container">
+          <hr class="divider">
+          <p class="account-prompt">¿Ya tienes una cuenta?</p>
+        </div>
+
+        <a href="../index.html" class="btn btn-secondary btn-block btn-no-gap">Iniciar Sesión</a>
+      </form>
+    </main>
+  </div>
+
+  <script src="../js/tutorcampus.js"></script>
+  <script src="../js/registro.js"></script>
+</body>
+</html>

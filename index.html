@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TutorCampus - Iniciar Sesión</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <main class="login-card">
+      <header class="card-header">
+        <h1 class="app-title">TutorCampus</h1>
+        <h2 class="subtitle">INICIAR SESIÓN</h2>
+      </header>
+
+      <form class="login-form" id="loginForm" action="#" method="POST">
+        <div class="input-group">
+          <input type="email" id="email" placeholder="Correo Institucional" required autocomplete="email">
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="password" placeholder="Contraseña" required autocomplete="current-password">
+        </div>
+
+        <button type="submit" class="btn btn-primary">Entrar</button>
+
+        <p id="loginMsg" class="form-msg" role="alert"></p>
+
+        <div class="divider-container">
+          <hr class="divider">
+          <p class="account-prompt">¿No tienes cuenta?</p>
+        </div>
+
+        <a href="html/registro.html" class="btn btn-secondary btn-block btn-no-gap">Crear cuenta</a>
+      </form>
+    </main>
+  </div>
+
+  <script src="js/tutorcampus.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

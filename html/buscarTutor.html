@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TutorCampus - Buscar Tutor</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/style_bT.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="icon" type="image/x-icon" href="../favicon/favicon.ico">
+</head>
+<body>
+  <div class="page-wrapper">
+    <main class="login-card">
+
+      <nav class="top-nav">
+        <a href="logeado_pantalla.html" class="nav-btn">← Regresar</a>
+        <button type="button" class="nav-btn logout js-logout">Cerrar sesión</button>
+      </nav>
+
+      <header class="card-header">
+        <h1 class="app-title">TutorCampus</h1>
+      </header>
+
+      <div class="login-form">
+        <div class="buscar-Tutor">
+          <label class="role-label" for="selectMateria">Buscar Tutor</label>
+          <select id="selectMateria"></select>
+        </div>
+
+        <div class="input-Tutor" id="resultadosTutores"></div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="../js/tutorcampus.js"></script>
+  <script src="../js/buscarTutor.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+/* Panel de administración */
+.admin-card {
+  max-width: 560px;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.75rem 0.25rem;
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 6px;
+  backdrop-filter: blur(4px);
+}
+
+.stat-num {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  opacity: 0.9;
+}
+
+.admin-tools {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 0.25rem;
+}
+
+.admin-search {
+  flex: 1;
+  min-width: 0;
+  padding: 0.7rem 0.9rem;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #333333;
+  font-family: inherit;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.admin-search:focus {
+  border-color: #aa3737;
+}
+
+.admin-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.user-card {
+  color: #333333;
+}
+
+.user-card:hover {
+  transform: none;
+}
+
+.user-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.user-name {
+  font-size: 1rem;
+  color: #222222;
+}
+
+.badge {
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #777777;
+}
+
+.badge-estudiante { background-color: #3a7d5c; }
+.badge-tutor      { background-color: #3d5f9e; }
+.badge-admin      { background-color: #aa3737; }
+
+.user-data {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 0.75rem;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.user-data dt {
+  color: #666666;
+}
+
+.user-data dd {
+  word-break: break-all;
+}
+
+.user-data code {
+  padding: 0.1rem 0.4rem;
+  background-color: #ffffff;
+  border-radius: 3px;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.85rem;
+}
+
+.btn-eliminar {
+  padding: 0.6rem;
+  background-color: transparent;
+  border: 1px solid #aa3737;
+  color: #aa3737;
+  font-size: 0.9rem;
+}
+
+.btn-eliminar:hover {
+  background-color: #aa3737;
+  color: #ffffff;
+}
+
+.user-note {
+  font-size: 0.8rem;
+  color: #666666;
+}
+
+@media (max-width: 420px) {
+  .admin-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .admin-tools {
+    flex-direction: column;
+  }
+}

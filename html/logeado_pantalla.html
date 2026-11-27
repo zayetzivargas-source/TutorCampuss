@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TutorCampus - Inicio</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="icon" type="image/x-icon" href="../favicon/favicon.ico">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <main class="dashboard-card">
+
+      <nav class="top-nav">
+        <button type="button" class="nav-btn logout js-logout">Cerrar sesión</button>
+      </nav>
+
+      <header class="dashboard-header">
+        <h1 class="app-title">TutorCampus</h1>
+        <h2 class="user-greeting" id="userGreeting">Hola</h2>
+      </header>
+
+      <section class="search-section">
+        <div class="input-group">
+          <a href="buscarTutor.html" id="search-tutor-btn" class="btn btn-search">
+            🔍 Buscar tutorías por materia
+          </a>
+        </div>
+      </section>
+
+      <section class="dashboard-section">
+        <a href="misSesiones.html" class="btn-link">
+          <h3 class="section-title">Próximas sesiones <span class="section-link">Ver todas →</span></h3>
+          <div class="info-card session-card">
+            <p class="session-info" id="proximaSesionTexto">No tienes sesiones próximas.</p>
+          </div>
+        </a>
+      </section>
+
+      <section class="dashboard-section">
+        <h3 class="section-title">Recomendado para ti</h3>
+        <div class="tutors-grid" id="recomendadosGrid"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="../js/tutorcampus.js"></script>
+  <script src="../js/inicioEstudiante.js"></script>
+</body>
+</html>

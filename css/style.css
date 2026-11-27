@@ -1,0 +1,271 @@
+/* Reset general y configuración de tipografía */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* --- MODIFICACIÓN AQUÍ --- */
+/* Fondo global de la página web con imagen y capa de color */
+body {
+  /* Definimos la imagen de fondo */
+  background-image: 
+    /* Capa 1: Un degradado semitransparente con tu color original (rgba) */
+    linear-gradient(rgba(229, 151, 125, 0.85), rgba(229, 151, 125, 0.85)),
+    /* Capa 2: La ruta a tu imagen (asegúrate de que la ruta sea correcta) */
+    url('../img/kollsd-board-5599231.jpg'); /* <--- CAMBIA ESTO por el nombre de tu imagen */
+  
+  /* Propiedades del fondo */
+  background-size: cover;       /* Cubre toda la pantalla */
+  background-position: center;  /* Centra la imagen */
+  background-repeat: no-repeat; /* No repite la imagen */
+  background-attachment: fixed; /* Fija el fondo al hacer scroll (efecto moderno) */
+
+  /* Mantenemos el centrado */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* ------------------------- */
+
+/* El resto de tus estilos permanecen IGUAL */
+
+/* Contenedor fluido en la web */
+.page-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+/* Tarjeta principal del formulario */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  /* Aseguramos que el texto dentro de la tarjeta blanca tenga contraste si es necesario */
+}
+
+/* Encabezados */
+.card-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  /* Texto con sombra sutil para mejorar lectura sobre imagen */
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3); 
+}
+
+.app-title {
+  font-size: 2.75rem;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* Estilos de la forma y campos de texto */
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group {
+  margin-bottom: 1.25rem;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  /* Las cajas de texto ahora serán blanco sólido para asegurar legibilidad */
+  background-color: #ffffff; 
+  border: 2px solid transparent;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  color: #333333;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.input-group input:focus {
+  background-color: #ffffff;
+  border-color: #aa3737; /* Borde color vino al enfocar */
+}
+
+.input-group input::placeholder {
+  color: #999999; /* Un gris un poco más oscuro para el placeholder */
+}
+
+/* Botones */
+.btn {
+  width: 100%;
+  padding: 0.85rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn:active {
+  transform: scale(0.99);
+}
+
+.btn-primary {
+  background-color: #aa3737;
+  color: #ffffff;
+  /* Sombra en botón para destacar sobre imagen */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2); 
+}
+
+.btn-primary:hover {
+  background-color: #8e2d2d;
+}
+
+/* Separador horizontal */
+.divider-container {
+  margin: 1.5rem 0 1.25rem;
+  text-align: center;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.7); /* Un poco más visible */
+  margin-bottom: 0.75rem;
+}
+
+.account-prompt {
+  font-size: 0.85rem;
+  color: #ffffff; /* Texto blanco */
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+.btn-link {
+  text-decoration: none;
+  width: 100%;
+  display: block;
+  margin-bottom: 1.25rem; /* Añadido para separar botones */
+}
+
+/* Sección de selección de rol */
+.role-selection {
+  margin-top: 0.5rem;
+}
+
+.role-label {
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+.role-buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn-role {
+  background-color: #aa3737;
+  color: #ffffff;
+  font-size: 0.9rem;
+  padding: 0.75rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-role:hover,
+.btn-role:focus {
+  background-color: #8e2d2d;
+  outline: 2px solid white; /* Indicador visual claro de selección */
+}
+
+/* Botón secundario (Registrarme) */
+.btn-secondary {
+  background-color: rgba(255, 255, 255, 0.2); /* Translúcido */
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  backdrop-filter: blur(5px); /* Efecto vidrio (glassmorphism) moderno */
+  margin-top: 1rem;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Utilidades */
+.btn-block {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  box-sizing: border-box;
+  margin-top: 1.75rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* Adaptación responsive para pantallas muy pequeñas */
+@media (max-width: 400px) {
+  .role-buttons {
+    flex-direction: column;
+  }
+  .input-group, .input-group input {
+    width: 100%;
+  }
+}
+/* ---------- Agregados ---------- */
+
+/* Mensajes de los formularios (errores / confirmaciones) */
+.form-msg {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  text-align: center;
+  min-height: 1.2em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.btn-no-gap {
+  margin-top: 0;
+}
+
+/* Rol seleccionado en el registro */
+.btn-role.is-selected {
+  background-color: #8e2d2d;
+  outline: 2px solid #ffffff;
+}
+
+.btn-role:focus:not(.is-selected) {
+  outline: none;
+}
+
+.file-label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+  color: #ffffff;
+}
+
+.input-group input[type="file"] {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 0.6rem;
+}

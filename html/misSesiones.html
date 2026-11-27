@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TutorCampus - Mis Sesiones</title>
+  <link rel="stylesheet" href="../css/sesiones.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="icon" type="image/x-icon" href="../favicon/favicon.ico">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <main class="sessions-card">
+
+      <nav class="top-nav">
+        <a href="logeado_pantalla.html" class="nav-btn">← Regresar</a>
+        <button type="button" class="nav-btn logout js-logout">Cerrar sesión</button>
+      </nav>
+
+      <header class="sessions-header">
+        <h1 class="app-title">TutorCampus</h1>
+      </header>
+
+      <p class="sessions-subtitle">Mis sesiones</p>
+
+      <div class="tabs" role="tablist">
+        <button type="button" class="btn btn-tab is-active" id="tabProximas" role="tab" aria-selected="true">Próximas</button>
+        <button type="button" class="btn btn-tab" id="tabHistorial" role="tab" aria-selected="false">Historial</button>
+      </div>
+
+      <div class="sessions-list" id="sessionsList"></div>
+
+      <a href="buscarTutor.html" class="btn btn-volver">+ Agendar otra sesión</a>
+
+    </main>
+  </div>
+
+  <script src="../js/tutorcampus.js"></script>
+  <script src="../js/misSesiones.js"></script>
+</body>
+</html>

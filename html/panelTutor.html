@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TutorCampus - Panel Tutor</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/style_bT.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="icon" type="image/x-icon" href="../favicon/favicon.ico">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <main class="dashboard-card">
+
+      <nav class="top-nav">
+        <button type="button" class="nav-btn logout js-logout">Cerrar sesión</button>
+      </nav>
+
+      <header class="dashboard-header">
+        <h1 class="app-title">TutorCampus</h1>
+        <h2 class="user-greeting" id="saludoTutor">Hola, Tutor</h2>
+      </header>
+
+      <section class="dashboard-section">
+        <h3 class="section-title">Configurar perfil de tutor</h3>
+        <form class="login-form" id="formPerfilTutor">
+          <div class="input-group buscar-Tutor">
+            <label class="sr-only" for="materiaTutor">Materia</label>
+            <select id="materiaTutor" required></select>
+          </div>
+          <div class="input-group">
+            <input type="text" id="descripcionTutor" placeholder="Breve descripción" required maxlength="200">
+          </div>
+          <div class="input-group">
+            <label class="file-label" for="fotoTutor">Foto de perfil (opcional)</label>
+            <input type="file" id="fotoTutor" accept="image/*">
+          </div>
+          <div style="text-align: center; margin-bottom: 0.85rem;">
+            <img id="previewTutor" src="../img/tutor.png" alt="Foto del tutor" style="width: 84px; height: 84px; border-radius: 50%; object-fit: cover; background: #fff;">
+          </div>
+          <button type="submit" class="btn btn-primary">Guardar perfil</button>
+          <p id="guardadoMsg" class="form-msg" role="status"></p>
+        </form>
+      </section>
+
+      <section class="dashboard-section">
+        <h3 class="section-title">Sesiones solicitadas</h3>
+        <div id="sesionesTutor" style="display: flex; flex-direction: column; gap: 0.75rem;"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="../js/tutorcampus.js"></script>
+  <script src="../js/panelTutor.js"></script>
+</body>
+</html>

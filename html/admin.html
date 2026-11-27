@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TutorCampus - Administración</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <link rel="icon" type="image/x-icon" href="../favicon/favicon.ico">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <main class="dashboard-card admin-card">
+
+      <nav class="top-nav">
+        <button type="button" class="nav-btn logout js-logout">Cerrar sesión</button>
+      </nav>
+
+      <header class="dashboard-header">
+        <h1 class="app-title">TutorCampus</h1>
+        <h2 class="user-greeting">Panel de administración</h2>
+      </header>
+
+      <section class="admin-stats" id="adminStats"></section>
+
+      <section class="dashboard-section">
+        <h3 class="section-title">Usuarios registrados</h3>
+
+        <div class="admin-tools">
+          <input type="search" id="buscarUsuario" class="admin-search" placeholder="Buscar por nombre o correo">
+          <select id="filtroRol" class="admin-search">
+            <option value="">Todos los roles</option>
+            <option value="Estudiante">Estudiantes</option>
+            <option value="Tutor">Tutores</option>
+            <option value="Admin">Admin</option>
+          </select>
+        </div>
+
+        <p id="adminMsg" class="form-msg" role="status"></p>
+        <div id="listaUsuarios" class="admin-list"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="../js/tutorcampus.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
