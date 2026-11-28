@@ -62,6 +62,5 @@ TutorCampus/
 ├── img/
 ├── favicon/
 ├── docs/
-│   ├── mapa_navegacion.pdf
 │   └── responsividad/
 └── README.md
